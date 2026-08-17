@@ -1,0 +1,37 @@
+# CYCLOVER: Maximum Weight Cycle Cover Genome Assembly
+
+This project implements a genome assembly pipeline based on the Maximum Weight Cycle Cover (MWCC) approach. The workflow consists of three main stages: read generation, overlap graph construction, and MWCC computation.
+
+## Files
+
+- `generate_reads.py` – Generates sequencing reads from the reference genome.
+- `overlap_graph.cpp` – Constructs the read overlap graph for a specified minimum overlap threshold.
+- `mwcc.py` – Computes the Maximum Weight Cycle Cover from the generated overlap graph.
+- `experiment.sh` – Executes the complete pipeline.
+
+## Workflow
+
+1. Generate sequencing reads.
+2. Compile the overlap graph construction program.
+3. Build the overlap graph using the specified minimum overlap threshold.
+4. Compute the Maximum Weight Cycle Cover.
+5. Save the generated outputs and logs.
+
+## Running the Pipeline
+
+```bash
+bash experiment.sh
+```
+
+## Minimum Overlap Threshold
+
+The overlap threshold is controlled by the `MIN_OVERLAP` variable in `run.sh`. Modify this value to run experiments with different minimum overlap lengths.
+
+## Outputs
+
+The pipeline generates:
+
+- Simulated sequencing reads
+- Overlap graph
+- Maximum Weight Cycle Cover results
+- Execution logs (`output.log` and `error.log`)
