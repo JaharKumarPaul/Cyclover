@@ -1,4 +1,4 @@
-# CYCLOVER: Maximum Weight Cycle Cover Genome Assembly
+# CYCLOVER: A Bacterial Genome Assembly Framework Using Maximum Weight Cycle Covers on Read Overlap Graphs
 
 This project implements a genome assembly pipeline based on the Maximum Weight Cycle Cover (MWCC) approach. The workflow consists of three main stages: read generation, overlap graph construction, and MWCC computation.
 
