@@ -7,7 +7,9 @@ This project implements a genome assembly pipeline based on the Maximum Weight C
 - `generate_reads.py` – Generates sequencing reads from the reference genome.
 - `overlap_graph.cpp` – Constructs the read overlap graph for a specified minimum overlap threshold.
 - `mwcc.py` – Computes the Maximum Weight Cycle Cover from the generated overlap graph.
+- `reconstruct.py` - Reconstructs the DNA sequences from the identified cycles by following the read order and overlap relationships.
 - `experiment.sh` – Executes the complete pipeline.
+- `reconstruct_dna.sh` - Reconstructs the DNA from cycles. Note that this does not merge different cycles to form a single DNA sequence; it only reconstructs each cycle independently as a separate DNA sequence. 
 
 ## Workflow
 
